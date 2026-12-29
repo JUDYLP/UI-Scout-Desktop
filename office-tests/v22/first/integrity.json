@@ -1,0 +1,19 @@
+{
+ "questions": 360,
+ "matched_pages": 10,
+ "document_pages": 160,
+ "training_pixel_overlap": 0,
+ "public_answer_check": {
+  "v21_first": 105,
+  "v21_second": 104,
+  "v22_first": 128,
+  "v22_second": 126,
+  "base_first": 80,
+  "base_second": 82
+ },
+ "workbooks": 16,
+ "passed": {
+  "v21": 4,
+  "v22": 6
+ }
+}

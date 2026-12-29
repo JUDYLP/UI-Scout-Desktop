@@ -1,0 +1,120 @@
+{
+  "base": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "epochs": 2,
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "safetensors": "0.8.0",
+    "Pillow": "13.0.0",
+    "huggingface_hub": "1.33.0"
+  },
+  "metrics": {
+    "base_val": {
+      "total": 48,
+      "correct": 7,
+      "unique": 38,
+      "hit": 2,
+      "wrong_points": 18
+    },
+    "base_cursor": {
+      "total": 24,
+      "correct": 4,
+      "unique": 12,
+      "hit": 0,
+      "wrong_points": 8
+    },
+    "base_test": {
+      "total": 96,
+      "correct": 9,
+      "unique": 74,
+      "hit": 5,
+      "wrong_points": 45
+    },
+    "e1_val": {
+      "total": 48,
+      "correct": 44,
+      "unique": 38,
+      "hit": 35,
+      "wrong_points": 0
+    },
+    "e2_val": {
+      "total": 48,
+      "correct": 46,
+      "unique": 38,
+      "hit": 37,
+      "wrong_points": 0
+    },
+    "e3_val": {
+      "total": 48,
+      "correct": 46,
+      "unique": 38,
+      "hit": 37,
+      "wrong_points": 0
+    },
+    "tuned_test": {
+      "total": 96,
+      "correct": 93,
+      "unique": 74,
+      "hit": 71,
+      "wrong_points": 0
+    },
+    "tuned_cursor": {
+      "total": 24,
+      "correct": 15,
+      "unique": 12,
+      "hit": 8,
+      "wrong_points": 1
+    },
+    "base_browser": {
+      "total": 32,
+      "correct": 4,
+      "unique": 24,
+      "hit": 0,
+      "wrong_points": 7
+    },
+    "vision_browser": {
+      "total": 32,
+      "correct": 27,
+      "unique": 24,
+      "hit": 19,
+      "wrong_points": 0
+    },
+    "ocr_browser": {
+      "total": 32,
+      "correct": 8,
+      "unique": 24,
+      "hit": 4,
+      "wrong_points": 0
+    },
+    "agreement_browser": {
+      "total": 32,
+      "correct": 7,
+      "unique": 24,
+      "hit": 3,
+      "wrong_points": 0
+    },
+    "native_vision": {
+      "total": 13,
+      "correct": 11,
+      "unique": 12,
+      "hit": 10,
+      "wrong_points": 0
+    },
+    "native_ocr": {
+      "total": 13,
+      "correct": 6,
+      "unique": 12,
+      "hit": 5,
+      "wrong_points": 5
+    }
+  },
+  "index_versions": {
+    "rapidocr_onnxruntime": "1.2.3",
+    "onnxruntime": "1.32.0",
+    "numpy": "2.4.6",
+    "playwright": "1.66.1"
+  }
+}

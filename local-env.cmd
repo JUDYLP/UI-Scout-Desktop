@@ -1,0 +1,20 @@
+@echo off
+cd /d "%~dp0"
+if /i "%~d0"=="C:" (echo Use a non-C drive for UI-Scout. & exit /b 1)
+set "SCOUT_CACHE=%~dp0.cache"
+set "TEMP=%SCOUT_CACHE%\tmp"
+set "TMP=%TEMP%"
+if not exist "%TEMP%" mkdir "%TEMP%"
+set "UV_CACHE_DIR=%SCOUT_CACHE%\uv"
+set "UV_PYTHON_INSTALL_DIR=%SCOUT_CACHE%\python"
+set "HF_HOME=%SCOUT_CACHE%\hf"
+set "TORCH_HOME=%SCOUT_CACHE%\torch"
+set "CUDA_CACHE_PATH=%SCOUT_CACHE%\cuda"
+set "TRITON_CACHE_DIR=%SCOUT_CACHE%\triton"
+set "TORCHINDUCTOR_CACHE_DIR=%SCOUT_CACHE%\inductor"
+set "PIP_CACHE_DIR=%SCOUT_CACHE%\pip"
+set "XDG_CACHE_HOME=%SCOUT_CACHE%"
+set "PYTHONUTF8=1"
+set "PYTHONNOUSERSITE=1"
+set "PYTHONDONTWRITEBYTECODE=1"
+exit /b 0

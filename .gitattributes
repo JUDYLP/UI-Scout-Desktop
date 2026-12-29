@@ -1,0 +1,3 @@
+# Preserve byte hashes of frozen experiment files across Windows checkouts.
+* -text
+*.pdf binary

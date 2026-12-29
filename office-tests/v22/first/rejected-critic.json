@@ -1,0 +1,23 @@
+{
+ "public": {
+  "n": 160,
+  "errors": 32,
+  "alarms": 72,
+  "true_alarms": 28,
+  "hypothetical": 126
+ },
+ "sim": {
+  "n": 160,
+  "errors": 1,
+  "alarms": 27,
+  "true_alarms": 0,
+  "hypothetical": 159
+ },
+ "dense": {
+  "n": 40,
+  "errors": 15,
+  "alarms": 27,
+  "true_alarms": 11,
+  "hypothetical": 24
+ }
+}
