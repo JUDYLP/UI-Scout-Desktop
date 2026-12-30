@@ -1,0 +1,30 @@
+{
+ "public": {
+  "first_error_patterns": {
+   "number_read_as_blank": 5,
+   "same_row_match": 3,
+   "no_labeled_match": 31,
+   "blank_read_as_number": 16,
+   "same_column_match": 11,
+   "invalid": 1
+  },
+  "high_direct_vs_high_check": {
+   "review_only": 6,
+   "both_correct": 113,
+   "direct_only": 9,
+   "both_wrong": 17
+  }
+ },
+ "dense": {
+  "first_error_patterns": {
+   "no_labeled_match": 3,
+   "same_row_match": 1
+  },
+  "high_direct_vs_high_check": {
+   "both_correct": 75,
+   "direct_only": 3,
+   "both_wrong": 1,
+   "review_only": 1
+  }
+ }
+}
