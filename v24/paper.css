@@ -1,0 +1,24 @@
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.68 "Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:#19354a;background:#dae4e8;font-variant-numeric:tabular-nums}
+section{margin:20px auto;width:210mm;height:297mm;background:white;padding:13mm 15mm 15mm;position:relative;break-after:page}
+section:last-child{break-after:auto}
+section:before{content:"";position:absolute;top:0;left:0;width:100%;height:7px;background:linear-gradient(to right,#134359 0 70%,#068e7c 70%)}
+header,footer{display:flex;align-items:center;justify-content:space-between;font-size:12px;line-height:1.6;color:#536c79}
+header{padding-bottom:13px;border-bottom:1px solid #b3c6cc}
+header strong{letter-spacing:1.8px;color:#0d756e}
+footer{position:absolute;left:15mm;right:15mm;bottom:11mm;border-top:1px solid #b3c6cc;padding-top:9px}
+h1{font-size:29px;letter-spacing:-.45px;line-height:1.35;color:#123450;margin:25px 0 8px}
+h2{font-size:18px;line-height:1.4;margin:23px 0 9px;color:#007568}
+p{margin:7px 0 12px} .lead{color:#516b7c;margin:0 0 19px;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.38;margin:10px 0 12px}
+th,td{text-align:right;padding:8px 7px;border-bottom:1px solid #dce5e8;white-space:nowrap}
+th{color:white;background:#18384c;font-weight:600}
+tr:nth-child(even){background:#f0f6f6}td:first-child,th:first-child{text-align:left;padding-left:11px}
+.note{background:#ecf6f4;border-left:4px solid #008475;padding:12px 15px;margin:15px 0;color:#164a4d}
+.small{font-size:12.5px;color:#506879}
+.key{display:flex;gap:21px;margin:22px 0 17px}.key div{flex:1;padding:14px;background:#ecf4f5;color:#4a6879;font-size:13px}.key b{display:block;font-size:26px;line-height:1.4;color:#0c5459}
+.bar{display:grid;grid-template-columns:100px 1fr 80px;gap:10px;align-items:center;margin:9px 0;font-size:13px}.bar b{text-align:right}
+.track{background:#e8eff0;height:14px}.fill{height:100%;background:#0a877c}
+.tight td,.tight th{padding:6px 6px}
+@media print{body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}section{margin:0}}

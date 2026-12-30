@@ -1,0 +1,12 @@
+{
+  "base": "models/v3/base",
+  "train_root": "training/approved",
+  "excluded_hashes": "eval-v24/exclude.json",
+  "output": "training-runs/v24-candidate",
+  "seed": 2401,
+  "rank": 8,
+  "epochs": 1,
+  "lr": 0.00005,
+  "save_every": 25,
+  "cap": 1400
+}

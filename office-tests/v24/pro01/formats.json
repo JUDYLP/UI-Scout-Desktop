@@ -1,0 +1,32 @@
+[
+  {
+    "model": "base",
+    "n": 52,
+    "hits": 5,
+    "valid_miss": 18,
+    "invalid": 29,
+    "four_int_list": 29,
+    "other": 0,
+    "valid_accuracy": 0.21739130434782608
+  },
+  {
+    "model": "v3",
+    "n": 52,
+    "hits": 9,
+    "valid_miss": 43,
+    "invalid": 0,
+    "four_int_list": 0,
+    "other": 0,
+    "valid_accuracy": 0.17307692307692307
+  },
+  {
+    "model": "owl",
+    "n": 52,
+    "hits": 5,
+    "valid_miss": 47,
+    "invalid": 0,
+    "four_int_list": 0,
+    "other": 0,
+    "valid_accuracy": 0.09615384615384616
+  }
+]

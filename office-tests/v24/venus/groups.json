@@ -1,0 +1,686 @@
+[
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "lang",
+    "value": "cn",
+    "n": 12,
+    "hits": 2,
+    "accuracy": 0.16666666666666666
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "lang",
+    "value": "en",
+    "n": 12,
+    "hits": 2,
+    "accuracy": 0.16666666666666666
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "lang",
+    "value": "cn",
+    "n": 12,
+    "hits": 7,
+    "accuracy": 0.5833333333333334
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "lang",
+    "value": "en",
+    "n": 12,
+    "hits": 6,
+    "accuracy": 0.5
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "lang",
+    "value": "cn",
+    "n": 12,
+    "hits": 7,
+    "accuracy": 0.5833333333333334
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "lang",
+    "value": "en",
+    "n": 12,
+    "hits": 6,
+    "accuracy": 0.5
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "ui",
+    "value": "bbox",
+    "n": 24,
+    "hits": 4,
+    "accuracy": 0.16666666666666666
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "ui",
+    "value": "bbox",
+    "n": 24,
+    "hits": 13,
+    "accuracy": 0.5416666666666666
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "ui",
+    "value": "bbox",
+    "n": 24,
+    "hits": 13,
+    "accuracy": 0.5416666666666666
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "app",
+    "value": "Pixso",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "app",
+    "value": "xiechen",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "app",
+    "value": "wikipedia",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "app",
+    "value": "PowerPoint_zh_windows",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "app",
+    "value": "excel",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "app",
+    "value": "zhihu",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "app",
+    "value": "IntelliJ_IDEA",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "app",
+    "value": "pdd",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "app",
+    "value": "reddit",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "app",
+    "value": "Obsidian_en_Mac",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "app",
+    "value": "rednote",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "app",
+    "value": "jira",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "app",
+    "value": "Pixso",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "app",
+    "value": "xiechen",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "app",
+    "value": "wikipedia",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "app",
+    "value": "PowerPoint_zh_windows",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "app",
+    "value": "excel",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "app",
+    "value": "zhihu",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "app",
+    "value": "IntelliJ_IDEA",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "app",
+    "value": "pdd",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "app",
+    "value": "reddit",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "app",
+    "value": "Obsidian_en_Mac",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "app",
+    "value": "rednote",
+    "n": 2,
+    "hits": 1,
+    "accuracy": 0.5
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "app",
+    "value": "jira",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "app",
+    "value": "Pixso",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "app",
+    "value": "xiechen",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "app",
+    "value": "wikipedia",
+    "n": 2,
+    "hits": 1,
+    "accuracy": 0.5
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "app",
+    "value": "PowerPoint_zh_windows",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "app",
+    "value": "excel",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "app",
+    "value": "zhihu",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "app",
+    "value": "IntelliJ_IDEA",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "app",
+    "value": "pdd",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "app",
+    "value": "reddit",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "app",
+    "value": "Obsidian_en_Mac",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "app",
+    "value": "rednote",
+    "n": 2,
+    "hits": 2,
+    "accuracy": 1
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "app",
+    "value": "jira",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "category",
+    "value": "desktop",
+    "n": 8,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "category",
+    "value": "mobile",
+    "n": 8,
+    "hits": 2,
+    "accuracy": 0.25
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "category",
+    "value": "web",
+    "n": 8,
+    "hits": 2,
+    "accuracy": 0.25
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "category",
+    "value": "desktop",
+    "n": 8,
+    "hits": 2,
+    "accuracy": 0.25
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "category",
+    "value": "mobile",
+    "n": 8,
+    "hits": 5,
+    "accuracy": 0.625
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "category",
+    "value": "web",
+    "n": 8,
+    "hits": 6,
+    "accuracy": 0.75
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "category",
+    "value": "desktop",
+    "n": 8,
+    "hits": 2,
+    "accuracy": 0.25
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "category",
+    "value": "mobile",
+    "n": 8,
+    "hits": 6,
+    "accuracy": 0.75
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "category",
+    "value": "web",
+    "n": 8,
+    "hits": 5,
+    "accuracy": 0.625
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "area_bin",
+    "value": "small",
+    "n": 10,
+    "hits": 2,
+    "accuracy": 0.2
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "area_bin",
+    "value": "larger",
+    "n": 12,
+    "hits": 2,
+    "accuracy": 0.16666666666666666
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "area_bin",
+    "value": "tiny",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "area_bin",
+    "value": "small",
+    "n": 10,
+    "hits": 4,
+    "accuracy": 0.4
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "area_bin",
+    "value": "larger",
+    "n": 12,
+    "hits": 9,
+    "accuracy": 0.75
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "area_bin",
+    "value": "tiny",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "area_bin",
+    "value": "small",
+    "n": 10,
+    "hits": 7,
+    "accuracy": 0.7
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "area_bin",
+    "value": "larger",
+    "n": 12,
+    "hits": 6,
+    "accuracy": 0.5
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "area_bin",
+    "value": "tiny",
+    "n": 2,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "display",
+    "value": ">3000",
+    "n": 18,
+    "hits": 4,
+    "accuracy": 0.2222222222222222
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "display",
+    "value": "1921-3000",
+    "n": 6,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "display",
+    "value": ">3000",
+    "n": 18,
+    "hits": 11,
+    "accuracy": 0.6111111111111112
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "display",
+    "value": "1921-3000",
+    "n": 6,
+    "hits": 2,
+    "accuracy": 0.3333333333333333
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "display",
+    "value": ">3000",
+    "n": 18,
+    "hits": 11,
+    "accuracy": 0.6111111111111112
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "display",
+    "value": "1921-3000",
+    "n": 6,
+    "hits": 2,
+    "accuracy": 0.3333333333333333
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "error",
+    "value": "invalid",
+    "n": 16,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "error",
+    "value": "unknown",
+    "n": 4,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "base",
+    "arm": "A",
+    "field": "error",
+    "value": "correct",
+    "n": 4,
+    "hits": 4,
+    "accuracy": 1
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "error",
+    "value": "unknown",
+    "n": 11,
+    "hits": 0,
+    "accuracy": 0
+  },
+  {
+    "model": "owl",
+    "arm": "A",
+    "field": "error",
+    "value": "correct",
+    "n": 13,
+    "hits": 13,
+    "accuracy": 1
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "error",
+    "value": "correct",
+    "n": 13,
+    "hits": 13,
+    "accuracy": 1
+  },
+  {
+    "model": "v3",
+    "arm": "A",
+    "field": "error",
+    "value": "unknown",
+    "n": 11,
+    "hits": 0,
+    "accuracy": 0
+  }
+]

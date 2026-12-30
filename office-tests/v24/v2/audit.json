@@ -1,0 +1,10 @@
+{
+  "lock": "26aeae1bbe3fcf8281d82b4c863460dc5c0feea817a44517af7e1b2a95ed9736",
+  "raw": {
+    "raw-base.jsonl": "3127a3da3d80b974a7ff58af05320c0508875ba38fdd4dc09d56d9dee2dcb8f5",
+    "raw-owl.jsonl": "caff0f69c60dc7114294eee9b2de68166eda66dd50ad78dac803f25cc3049e6b",
+    "raw-v3.jsonl": "ca7c9b3b6f48cd9cc549a907681f28985ee61c61f1e496f52e0c766c4fc2fecb"
+  },
+  "analysis": "3ccc7ba0c80832df978ce88b596402344c6669c4d7536b8504de51dfe6b4d54c",
+  "status": "complete"
+}

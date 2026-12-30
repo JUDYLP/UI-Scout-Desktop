@@ -1,0 +1,38 @@
+[
+  {
+    "left": "owl/A",
+    "right": "v3/A",
+    "n": 12,
+    "clusters": 6,
+    "wins": 1,
+    "losses": 1,
+    "delta": 0.0,
+    "lo": -0.2857142857142857,
+    "hi": 0.2857142857142857,
+    "p": 1.0
+  },
+  {
+    "left": "v3/A",
+    "right": "base/A",
+    "n": 12,
+    "clusters": 6,
+    "wins": 7,
+    "losses": 1,
+    "delta": 0.5,
+    "lo": 0.0,
+    "hi": 0.9,
+    "p": 0.25548722563871806
+  },
+  {
+    "left": "owl/A",
+    "right": "base/A",
+    "n": 12,
+    "clusters": 6,
+    "wins": 7,
+    "losses": 1,
+    "delta": 0.5,
+    "lo": 0.0,
+    "hi": 0.9,
+    "p": 0.25028748562571873
+  }
+]

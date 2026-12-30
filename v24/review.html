@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UI-Scout · 视觉定位复盘</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#182c40;font:14px/1.55 system-ui,"Microsoft Yahei",sans-serif}
+header,nav,section{padding:14px 3vw}header{display:flex;align-items:center;gap:18px;background:#122c44;color:white}
+header b{color:#72eacf;letter-spacing:.12em}header span{margin-left:auto} h1{font-size:19px;margin:0}nav{display:flex;gap:10px;align-items:end;flex-wrap:wrap;background:white;border-bottom:1px solid #d5dee6}
+label{font-size:12px;color:#49637d}select,button,input{display:block;border:1px solid #cad7e2;background:white;border-radius:6px;height:35px;padding:5px 10px;color:#16344f}
+button{cursor:pointer}button:hover{background:#e0f6f2}button:disabled{opacity:.45}
+#case{max-width:26em}h2{margin:2px 0 10px;font-size:18px}main{display:grid;grid-template-columns:minmax(0,1fr) minmax(310px,30%);gap:16px}
+figure,aside{margin:0;background:white;border-radius:10px;border:1px solid #d6e0e8;overflow:hidden}
+aside{padding:14px;align-self:start}small{color:#586e82}#photo{overflow:auto;max-height:75vh;background:#102337}canvas{display:block;width:100%;height:auto}
+#photo.actual canvas{width:auto}figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:14px;padding:10px 14px}
+article{padding:9px 0;border-bottom:1px solid #e1e6ec}article small{display:block}pre{font:12px/1.5 monospace;background:#f5f8fb;padding:6px;margin:4px 0;white-space:pre-wrap;overflow-wrap:anywhere;max-height:130px;overflow:auto}
+h3{font-size:14px;margin:0 0 4px}.good{color:#00795b}.bad{color:#b63822}#zoom{margin:7px 0}a{color:#196795}
+@media(max-width:850px){main{display:block}aside{margin-top:12px}header{flex-wrap:wrap}}
+</style>
+<header><b>UI-SCOUT / 24</b><h1>视觉定位复盘</h1><span id="count"></span></header>
+<nav>
+<label>评测集<select id="ds"></select></label><label>指令<select id="lang"><option value="">全部</option><option>cn</option><option>en</option></select></label>
+<label>策略<select id="arm"></select></label><label>主模型<select id="left"></select></label><label>对照模型<select id="right"></select></label>
+<label>主模型结果<select id="err"><option value="">全部</option><option value="correct">命中</option><option value="unknown">未命中 · 原因待定</option><option value="invalid">无效</option><option value="abstain">明确拒答</option><option value="no_initial">无初答</option><option>oom</option><option>exception</option></select></label>
+<label>胜负关系<select id="win"><option value="">全部</option><option value="10">仅主模型命中</option><option value="01">仅对照命中</option><option value="11">都命中</option><option value="00">都失败</option></select></label>
+<label>初答到当前<select id="change"><option value="">全部</option><option value="01">修复</option><option value="10">改坏</option><option value="00">仍错</option><option value="11">保持正确</option></select></label>
+<label>软件类别<select id="category"></select></label>
+<label>内容筛选<input id="search" type="search" placeholder="查指令或软件名称"></label>
+<label>题目<select id="case"></select></label><button id="prev">上一题</button><button id="next">下一题</button>
+</nav>
+<section><h2 id="task"></h2><main id="detail">
+<figure><div id="photo"><canvas id="screen"></canvas></div>
+<figcaption><span style="color:#007444">▭ 真值</span><span style="color:#ae2d15">● 主模型</span><span style="color:#1859b9">◆ 对照</span><span>＋ 主模型初答</span><span>虚线框为裁剪范围</span><button id="toggle">原始大小 / 适应</button><a id="src" target="_blank" rel="noopener">打开原图</a></figcaption>
+</figure>
+<aside><h3 id="meta"></h3><div id="cards"></div><h3 id="zoomtitle"></h3><canvas id="zoom"></canvas><small>局部图保留原图像素。无定位点时检查原始输出。误差位置不足以判定语义或相邻控件误选。</small></aside>
+</main></section>
+<script>
+const data=__DATA__, $=id=>document.getElementById(id), val=k=>$(k).value;
+const names={A:'A · 全图 960',mid:'全图 1400',B:'B · 高清 1920',C:'C · 局部独立',D:'D · 双图',E:'E · 局部含初答',F:'F · 动态',same:'原图含初答',high:'高清含初答',native:'原配置适配'};
+function opts(k,values,preferred){let old=preferred||val(k);$(k).replaceChildren(...values.map(v=>new Option(k==='arm'?names[v]:v,v)));if(values.includes(old))$(k).value=old}
+const unique=a=>[...new Set(a)];opts('ds',Object.keys(data));let cases=[],ix=0,gen=0;
+function filter(event){
+ const chosen=val('right');
+ const rows=data[val('ds')];opts('arm',unique(rows.map(r=>r.arm)));
+ const langs=unique(rows.map(r=>r.lang));if(!langs.includes(val('lang'))) $('lang').value='';
+ opts('category',['全部',...unique(rows.map(r=>r.category))]);
+ const rr=rows.filter(r=>r.arm===val('arm')&&(!val('lang')||r.lang===val('lang')));
+ const models=unique(rr.map(r=>r.model));opts('left',models,val('left')||'v3');opts('right',models.filter(x=>x!==val('left')),val('right')||'owl');
+ if(val('arm')!=='A'){
+  const old=chosen;$('right').add(new Option(val('left')+' · 初答','initial'));
+  if(old==='initial'||models.length===1)$('right').value='initial'
+ }
+ const comparison=val('right')==='initial'?rows.filter(r=>r.model===val('left')&&r.arm==='A'):rr.filter(r=>r.model===val('right'));
+ const right=new Map(comparison.map(r=>[r.id,r]));
+ cases=rr.filter(r=>r.model===val('left')&&right.has(r.id)).map(r=>[r,right.get(r.id)]).filter(([a,b])=>(!val('err')||a.error===val('err'))&&(!val('win')||String(+a.correct)+String(+b.correct)===val('win')));
+ const match=(val('search')||'').trim().toLowerCase();
+ cases=cases.filter(([a])=>(!val('change')||String(+a.initial_ok)+String(+a.correct)===val('change'))&&
+  (val('category')==='全部'||a.category===val('category'))&&(!match||(a.id+' '+a.q+' '+a.app).toLowerCase().includes(match)));
+ opts('case',cases.map(([r])=>r.id));ix=Math.max(0,$('case').selectedIndex);show()
+}
+function show(){
+ const id=++gen;
+ $('prev').disabled=ix<=0;$('next').disabled=ix>=cases.length-1;$('case').selectedIndex=ix;
+ $('count').textContent=(cases.length?ix+1:0)+' / '+cases.length;
+ $('detail').style.display=cases.length?'':'none';
+ if(!cases.length){$('task').textContent='没有符合筛选条件的样本';return}
+ const [a,b]=cases[ix];$('task').textContent=a.q;$('meta').textContent=[a.category,a.app,a.lang,a.ui,a.size.join('×'),'控件 '+a.target.join('×')].join('  ·  ');
+ $('cards').replaceChildren();
+ for(const r of [a,b]){
+  const el=document.createElement('article'),s=document.createElement('strong'),p=document.createElement('pre'),cost=document.createElement('small');
+  const explain={correct:'命中',unknown:'未命中，原因待定',invalid:'无效输出',abstain:'拒答',no_initial:'无初答',exception:'异常',oom:'显存不足'};
+  s.className=r.correct?'good':'bad';s.textContent=r.model+' · '+names[r.arm]+'  '+(explain[r.error]||r.error)+'  '+(r.point?r.point.map(Math.round).join(', '):'—');
+  p.textContent=r.raw||r.status;cost.textContent=r.calls+' 次推理 · '+r.total_tokens+' 视觉 Token · '+Math.round(r.total_ms)+' ms';
+  el.append(s,p,cost);
+  if(r.arm!=='A'){const init=document.createElement('div');init.textContent='初答 '+(r.initial_ok?'命中':'未命中')+' · '+(r.initial?r.initial.map(Math.round).join(', '):'—');el.append(init)}
+  if(r.views.length){const sizes=document.createElement('small');sizes.textContent='模型输入 '+r.views.map(v=>v.actual.join('×')).join(' + ')+' · 末图目标 '+r.effective.map(x=>x.toFixed(1)).join('×')+' px';el.append(sizes)}
+  if(r.id==='pycharm_macos-000-cn'&&r.model==='v3'&&r.arm==='E'){
+   const note=document.createElement('p');note.textContent='人工复核发现另一处 Add new run configuration… 链接。功能等价性未验证，原始单框判分保持不变。';el.append(note)
+  }
+  $('cards').append(el)
+ }
+ const img=new Image(),c=$('screen'),z=$('zoom');c.width=z.width=1;c.height=z.height=1;
+ img.onload=()=>{
+  if(id!==gen)return;
+  c.width=img.width;c.height=img.height;const ctx=c.getContext('2d');ctx.drawImage(img,0,0);
+  const w=Math.max(2,c.width/850);ctx.lineWidth=w;ctx.shadowColor='#122033';ctx.shadowBlur=w;
+  function rect([x,y,r,t],color){ctx.strokeStyle=color;ctx.strokeRect(x,y,r-x,t-y)}
+  if(a.crop){ctx.setLineDash([5*w,3*w]);rect(a.crop,'#ffa523');ctx.setLineDash([])}
+  rect(a.bbox,'#10ed8c');
+  function dot(p,k){if(!p)return;const [x,y]=p;ctx.beginPath();ctx.strokeStyle='white';ctx.fillStyle=k?'#1a63ff':'#f34524';
+   if(k){ctx.moveTo(x,y-6*w);ctx.lineTo(x+6*w,y);ctx.lineTo(x,y+6*w);ctx.lineTo(x-6*w,y);ctx.closePath()}else ctx.arc(x,y,3*w,0,2*Math.PI);ctx.fill();ctx.stroke()}
+  dot(b.point,1);dot(a.point,0);
+  if(a.initial&&a.arm!=='A'){const [x,y]=a.initial;ctx.strokeStyle='#fcbd19';ctx.beginPath();ctx.moveTo(x-5*w,y);ctx.lineTo(x+5*w,y);ctx.moveTo(x,y-5*w);ctx.lineTo(x,y+5*w);ctx.stroke()}
+  const [l,t,r,h]=a.bbox,box=a.crop||[Math.max(0,l-125),Math.max(0,t-100),Math.min(c.width,r+125),Math.min(c.height,h+100)];
+  $('zoomtitle').textContent=a.crop?'主模型原图裁剪（叠加判分）':'目标附近（只用于复盘）';
+  z.width=box[2]-box[0];z.height=box[3]-box[1];z.getContext('2d').drawImage(c,-box[0],-box[1])
+ };
+ img.onerror=()=>{if(id===gen)$('task').textContent='缺少本地原图 '+a.image};
+ $('src').href=img.src='../../eval-v24/'+a.image.split('/').map(encodeURIComponent).join('/')
+}
+for(const k of ['ds','arm','lang','left','right','err','win','category','change','search'])$(k).onchange=filter;
+$('case').onchange=()=>{ix=$('case').selectedIndex;show()};$('prev').onclick=()=>{ix--;show()};$('next').onclick=()=>{ix++;show()};
+$('toggle').onclick=()=>$('photo').classList.toggle('actual');filter()
+</script></html>

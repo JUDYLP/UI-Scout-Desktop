@@ -1,0 +1,18 @@
+{
+  "stage": "paused",
+  "lock": "662d0f7e275bb4b1d2ae7921e3afa91c044211b040d647d72e249eb6bf5b88fa",
+  "records": {
+    "base": 3162,
+    "v3": 1530,
+    "owl": 52
+  },
+  "sha256": {
+    "base": "ed640d4b071222d5182f3c73621ca73c9f3e70d0678ac6a2245154ec28b150a1",
+    "v3": "8a37b74fea6fb75f8c3db408cad02c3ade90df5a0a0cda02444cd638cfc3d597",
+    "owl": "302fd269f501dc16d14e1041f1d56fb4d38cfca8787fda2fa248f5738d307016"
+  },
+  "remaining": 4742,
+  "reused_per_model": 52,
+  "complete_first_stage": 1148,
+  "total_unique": 5736
+}

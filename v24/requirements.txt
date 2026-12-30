@@ -1,0 +1,11 @@
+# Choose the matching official CUDA wheel index for torch and torchvision.
+torch==2.14.1
+torchvision==0.29.1
+transformers==5.27.1
+peft==0.22.0
+accelerate==1.16.0
+pillow==13.0.0
+safetensors==0.8.0
+numpy
+# Optional PDF export
+reportlab

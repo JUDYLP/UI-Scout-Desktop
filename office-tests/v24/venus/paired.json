@@ -1,0 +1,74 @@
+[
+  {
+    "left": "owl/A",
+    "right": "v3/A",
+    "n": 24,
+    "clusters": 12,
+    "wins": 4,
+    "losses": 4,
+    "delta": 0.0,
+    "lo": -0.2916666666666667,
+    "hi": 0.3333333333333333,
+    "p": 1.0
+  },
+  {
+    "left": "v3/A",
+    "right": "base/A",
+    "n": 24,
+    "clusters": 12,
+    "wins": 9,
+    "losses": 0,
+    "delta": 0.375,
+    "lo": 0.125,
+    "hi": 0.625,
+    "p": 0.06269686515674217
+  },
+  {
+    "left": "owl/A",
+    "right": "base/A",
+    "n": 24,
+    "clusters": 12,
+    "wins": 9,
+    "losses": 0,
+    "delta": 0.375,
+    "lo": 0.125,
+    "hi": 0.6666666666666666,
+    "p": 0.06259687015649218
+  },
+  {
+    "left": "base/A/cn",
+    "right": "base/A/en",
+    "n": 12,
+    "clusters": 12,
+    "wins": 0,
+    "losses": 0,
+    "delta": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p": 1.0
+  },
+  {
+    "left": "owl/A/cn",
+    "right": "owl/A/en",
+    "n": 12,
+    "clusters": 12,
+    "wins": 1,
+    "losses": 0,
+    "delta": 0.08333333333333333,
+    "lo": 0.0,
+    "hi": 0.25,
+    "p": 1.0
+  },
+  {
+    "left": "v3/A/cn",
+    "right": "v3/A/en",
+    "n": 12,
+    "clusters": 12,
+    "wins": 1,
+    "losses": 0,
+    "delta": 0.08333333333333333,
+    "lo": 0.0,
+    "hi": 0.25,
+    "p": 1.0
+  }
+]

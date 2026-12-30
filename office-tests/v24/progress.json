@@ -1,0 +1,67 @@
+{
+  "phase": "分层子集报告",
+  "actual_inferences": 1148,
+  "results": {
+    "pro01": 1144,
+    "v2": 36,
+    "venus": 72
+  },
+  "pro": {
+    "base/A": 52,
+    "owl/A": 52,
+    "owl/B": 52,
+    "owl/mid": 52,
+    "owl/C": 52,
+    "owl/D": 52,
+    "owl/E": 52,
+    "owl/F": 52,
+    "owl/same": 52,
+    "owl/high": 52,
+    "owl/native": 52,
+    "v23/A": 52,
+    "v3/A": 52,
+    "v3/B": 52,
+    "v3/mid": 52,
+    "v3/C": 52,
+    "v3/D": 52,
+    "v3/E": 52,
+    "v3/F": 52,
+    "v3/same": 52,
+    "v3/high": 52,
+    "v3/native": 52
+  },
+  "matched": {
+    "v3": 52,
+    "owl": 52
+  },
+  "unique_inferences": 1148,
+  "coverage": "首轮三套分层子集",
+  "full_done": false,
+  "verification": {
+    "pro01": {
+      "raw": 1040,
+      "rows": 1144,
+      "questions": 52,
+      "non_ok": {
+        "base/A/invalid": 29,
+        "v3/native/abstain": 49
+      }
+    },
+    "v2": {
+      "raw": 36,
+      "rows": 36,
+      "questions": 12,
+      "non_ok": {
+        "base/A/invalid": 8
+      }
+    },
+    "venus": {
+      "raw": 72,
+      "rows": 72,
+      "questions": 24,
+      "non_ok": {
+        "base/A/invalid": 16
+      }
+    }
+  }
+}
